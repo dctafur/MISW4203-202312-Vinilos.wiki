@@ -1,1 +1,3 @@
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FpXe2vCz0lziwTy7xfcIFt6%2FVinilos%3Fpage-id%3D0%253A1%26node-id%3D39-28%26viewport%3D-38%252C418%252C0.7%26scaling%3Dscale-down" allowfullscreen></iframe>
+En el siguiente enlace se encuentra disponible el prototipo digital de media fidelidad (Wireframe navegable) que incluye las ventanas, componentes gráficos y transiciones para soportar las 8 (ocho) historias de usuario a implementar. 
+
+https://www.figma.com/proto/pXe2vCz0lziwTy7xfcIFt6/Vinilos?page-id=0%3A1&node-id=39-28&viewport=-38%2C418%2C0.7&scaling=scale-down
