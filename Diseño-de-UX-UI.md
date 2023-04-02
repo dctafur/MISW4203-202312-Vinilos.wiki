@@ -1,0 +1,1 @@
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FpXe2vCz0lziwTy7xfcIFt6%2FVinilos%3Fpage-id%3D0%253A1%26node-id%3D39-28%26viewport%3D-38%252C418%252C0.7%26scaling%3Dscale-down" allowfullscreen></iframe>
