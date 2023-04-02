@@ -15,3 +15,10 @@
 * Se debe comunicar al chat los bloqueantes inmediatamente sean detectados.
 
 * Tener un alto compromiso y puntualidad en las reuniones pactadas.
+
+* Realizar pull requests, se requiere la aprobacion de minimo un miembro del equipo.
+
+* Las ramas que se tendran son: main, develop, releases, hotfix y features.
+
+* La integracion se va realizar en la sesion del viernes de la segunda semana. La rama release se debe integrar a main.
+  
