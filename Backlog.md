@@ -11,6 +11,8 @@
 | [HU007](HU007) | Crear un álbum                                         | Como coleccionista quiero agregar un albúm al listado                                                        | 8            |
 | [HU011](HU011) | Agregar álbum a coleccionista                          | Como coleccionista quiero agrregar un álbum para poder venderlo o intercambiarlo                             | 8            |
 
+### Sprints de desarrollo
+
 | Sprint   | Historias de usuario a desarrollar                                        |
 | -------- | ------------------------------------------------------------------------- |
 | Sprint 1 | [HU001](HU001) -	Consultar catálogo de álbumes                          |
