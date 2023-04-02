@@ -1,7 +1,7 @@
 ### Inception
 * [Reglas de trabajo](Reglas-de-trabajo)
 * [Backlog](Backlog)
-* [Diseño de UX/UI](Diseño-de-UX/UI)
+* [Diseño de UX/UI](Diseño-de-UX-UI)
 ----------
 ### Sprint 1
 ----------
