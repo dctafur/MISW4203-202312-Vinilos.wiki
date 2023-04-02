@@ -3,9 +3,9 @@
 #### Reuniones
 
 * Planeación: se llevará a cabo un reunión de planeación todos los Lunes a las 9:00 p.m y cuya duración es de mínimo 1 (una) hora.
-* 
+
 * Seguimiento: se llevará a cabo una reunión de seguimiento todos los Viernes a las 7:00 p.m.
-* 
+
 * Demostración: se llevará a cabo una reunión en la segunda semana de cada etapa de desarrollo en el día Sábado a las 9:00 a.m. para realizar la grabación de la demo.
 
 #### Acuerdos
