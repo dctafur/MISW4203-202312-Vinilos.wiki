@@ -1,4 +1,4 @@
-Diseño de UX/UI
+### Diseño de UX/UI
 
 En el siguiente enlace se encuentra disponible el prototipo digital de media fidelidad (Wireframe navegable) que incluye las ventanas, componentes gráficos y transiciones para soportar las 8 (ocho) historias de usuario a implementar. 
 
