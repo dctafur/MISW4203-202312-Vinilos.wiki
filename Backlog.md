@@ -1,23 +1,10 @@
-### Backlog
-
-| Nombre                        | [HU001](HU001) - Consultar catálogo de álbumes                                                         |
-| ----------------------------- | ------------------------------------------------------------------------------------------------------ |
-| Descripción                   | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |
-| Sprint                        | Spint 1                                                                                                |
-| Estimación puntos de historia | ???                                                                                                    |
-| Responsable                   | ???                                                                                                    |
-| Sub-tareas                    | * Desarrollar vista para consultar catálogo de álbumes                                                 |
-|                               | * Integrar servicio web en vista para consultar catálogo de álbumes                                    |
-|                               | * Implementar pruebas en vista para consultar catálogo de álbumes                                      |
-|                               | * Verificar funcionamiento en dispositivos de vista para consultar catálogo de álbumes                 |
-
-| Nombre                        | [HU002](HU002) - Consultar la información detallada de un álbum                               |
-| ----------------------------- | --------------------------------------------------------------------------------------------- |
-| Descripción                   | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él |
-| Sprint                        | Spint 1                                                                                       |
-| Estimación puntos de historia | ???                                                                                           |
-| Responsable                   | ???                                                                                           |
-| Sub-tareas                    | *                                                                                             |
-|                               | *                                                                                             |
-|                               | *                                                                                             |
-|                               | *                                                                                             |
+| Identificador  | Nombre                                                 | Descripción                                                                                                  |
+| -------------- | ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
+| [HU001](HU001) | Consultar catálogo de álbumes                          | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan       |
+| [HU002](HU002) | Consultar la información detallada de un álbum         | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él                |
+| [HU003](HU003) | Consultar el listado de artistas                       | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan               |
+| [HU004](HU004) | Consultar la información detallada de un artista       | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él              |
+| [HU005](HU005) | Consultar listado de coleccionistas                    | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |
+| [HU006](HU006) | Consultar la información detallada de un coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales           |
+| [HU007](HU007) | ???                                                    | ???                                                                                                          |
+| [HU008](HU008) | ???                                                    | ???                                                                                                          |
