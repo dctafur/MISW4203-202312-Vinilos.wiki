@@ -1,6 +1,6 @@
-## Proyecto Vinilos
+### Vinilos App
 
-### Integrantes
+#### Integrantes
 
 | Nombre         | Correo                        |
 | -------------- | ----------------------------- |
