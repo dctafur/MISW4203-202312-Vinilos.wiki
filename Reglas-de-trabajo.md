@@ -2,7 +2,7 @@
 
 #### Reuniones
 
-* Planeación: Se llevara a cabo un reunión de planeación todos los Lunes a las 6:00 p.m.
+* Planeación: se llevara a cabo un reunión de planeación todos los Lunes a las 6:00 p.m y cuya duración es de mínimo 1 (una) hora.
 
 #### Acuerdos
 
