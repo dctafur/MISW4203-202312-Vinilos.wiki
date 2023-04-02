@@ -10,3 +10,17 @@
 | [HU006](HU006) | Consultar la información detallada de un coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales           | ???          |
 | [HU007](HU007) | Crear un álbum                                         | Como coleccionista quiero agregar un albúm al listado                                                        | ???          |
 | [HU011](HU011) | Agregar álbum a coleccionista                          | Como coleccionista quiero agrregar un álbum para poder venderlo o intercambiarlo                             | ???          |
+
+
+SPRINT 1
+HU001
+HU005
+
+
+
+SPRINT 2
+HU006
+HU007
+
+SPRINT 3
+HU011
