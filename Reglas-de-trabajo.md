@@ -1,4 +1,4 @@
-### Rreglas de trabajo
+### Reglas de trabajo
 
 #### Reuniones
 
