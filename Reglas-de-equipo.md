@@ -1,4 +1,4 @@
-## Acuerdos
+### Acuerdos
 
 | Acción                                              | Quién | Cuándo                                                                                                       | Dónde                                |
 | --------------------------------------------------- | ----- | ------------------------------------------------------------------------------------------------------------ | ------------------------------------ |
@@ -14,16 +14,16 @@
 | Actualización del repositorio                       | Todos | Tras informar una nueva versión en el repositorio en cualquiera de las ramas o cuando se considere necesario | En el repositorio local              |
 | Solución de conflictos                              | Todos | Cuando sea que se presenten conflictos al tratar de integrar alguna rama feature o hotfix en main            | En el repositorio remoto             |
 
-## Flujo de trabajo
+### Flujo de trabajo
 
-### Repositorio
+#### Repositorio
 
 | Nombre                  | Ubicación                                          | Propósito                                                                 |
 | ----------------------- | -------------------------------------------------- | ------------------------------------------------------------------------- |
 | MISW4203-202312-Vinilos | https://github.com/dctafur/MISW4203-202312-Vinilos | Utilizado para el control de versiones del proyecto durante el desarrollo |
 
 
-### Ramas
+#### Ramas
 
 | Nombre rama | Propósito                                                                                                                       |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
