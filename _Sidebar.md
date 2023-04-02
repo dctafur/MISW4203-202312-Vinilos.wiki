@@ -1,7 +1,10 @@
-## Seguimiento y Control
-* [Inception](Inception)
-* [Sprint 1](Sprint-1)
-* [Sprint 2](Sprint-2)
-* [Sprint 3](Sprint-3)
-## Equipo
-* [Reglas de trabajo](Reglas-de-equipo)
+### Inception
+* [Reglas de trabajo](Reglas-de-trabajo)
+* [Historias de usuario](Historias-de-usuario)
+* [Diseño de UX/UI](Diseño-de-UX-UI)
+----------
+### Sprint 1
+----------
+### Sprint 2
+----------
+### Sprint 3
