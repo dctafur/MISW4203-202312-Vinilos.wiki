@@ -2,4 +2,4 @@
 
 En el siguiente enlace se encuentra disponible la reunion realizada para la semana 1, donde se establece las reglas de trabajo en equipo y contrato:
 
-[Reunion Inception](https://www.figma.com/proto/pXe2vCz0lziwTy7xfcIFt6/Vinilos?page-id=0%3A1&node-id=39-28&viewport=-38%2C418%2C0.7&scaling=scale-down)
+[Reunion](https://uniandes-my.sharepoint.com/:v:/g/personal/ie_rodriguez_uniandes_edu_co/EQbfDHzcasNGp0mM61FKGVoBkM6a25sfvhcv5F9D9IO-vQ?e=ADA7yf)
