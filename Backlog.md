@@ -11,6 +11,16 @@
 | [HU007](HU007) | Crear un álbum                                         | Como coleccionista quiero agregar un albúm al listado                                                        | 8            |
 | [HU011](HU011) | Agregar álbum a coleccionista                          | Como coleccionista quiero agrregar un álbum para poder venderlo o intercambiarlo                             | 8            |
 
+### Definición de puntos de historia y priorización
+
+Se establece la HU001 como historia base y se estima que su esfuerzo corresponde a 8 puntos de historia dado que los requerimientos son suficientemente retadores en curva de aprendizaje y detalles visuales base para los demás desarrollos que requieren un esfuerzo mayor teniendo en cuenta el nivel de conocimientos de los integrantes del grupo.
+
+La asignación de historias en los sprints se dá basada en el nivel de dependencia que tienen entre sí los desarrollos, de esta manera podemos concluir que:
+- La HU006 depende de la HU005
+- La HU011 depende de la HU006
+- La HU004 depende de la HU003
+- La HU002 depende de la HU001
+
 ### Sprints de desarrollo
 
 | Sprint   | Historias de usuario a desarrollar                                        |
