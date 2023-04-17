@@ -3,6 +3,7 @@
 * [Backlog](Backlog)
 * [Diseño de UX/UI](Diseño-de-UX-UI)
 * [Reunion Inception](Reunion-inception)
+* [Reunion Semana 2](Reunion-semana-2)
 ----------
 ### Sprint 1
 ----------
