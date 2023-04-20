@@ -4,9 +4,10 @@
 * [Diseño de UX/UI](Diseño-de-UX-UI)
 * [Reunion Inception](Reunion-inception)
 * [Reunion Semana 2](Reunion-Inception---semana-2)
+* [Retrospectiva](Rectrospectiva)
 ----------
 ### Sprint 1
-* [Retrospectiva](Rectrospectiva)
+
 ----------
 ### Sprint 2
 ----------
