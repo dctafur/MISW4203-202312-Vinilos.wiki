@@ -6,6 +6,7 @@
 * [Reunion Semana 2](Reunion-Inception---semana-2)
 ----------
 ### Sprint 1
+* [Retrospectiva](Rectrospectiva)
 ----------
 ### Sprint 2
 ----------
