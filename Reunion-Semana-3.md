@@ -1,4 +1,4 @@
-### Reunion Sprint 1 - Iteracion 1 - Semana 3
+### Reunion Sprint 1 - Iteracion 1
 
 En el siguiente enlace se encuentra disponible la reunion realizada para la semana 3, donde se realiza organiza las actividades del sprint:
 
