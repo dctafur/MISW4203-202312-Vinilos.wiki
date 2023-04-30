@@ -1,6 +1,6 @@
 Diseño Arquitectonico
 
-![image](https://user-images.githubusercontent.com/111405714/235330930-f3fe54af-0c4b-492f-8c7a-7d89b88f5788.png)
+![Diseño Arquitectonico drawio](https://user-images.githubusercontent.com/111405714/235331437-16c29de8-4ea7-45d8-ae50-5ea246eed954.png)
 
 Diagrama de Contexto
 
