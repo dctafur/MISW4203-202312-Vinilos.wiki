@@ -9,7 +9,7 @@
 ### Sprint 1
 * [Estrategia de pruebas](Estrategia-de-Pruebas)
 * [Diseño Arquitectonico](Diseño-Arquitectonico)
-* [Reuniones Semana 3](Reuniones-Sprint-1)
+* [Reuniones](Reuniones-Sprint-1)
 * [APK](APK-Sprint-1)
 ----------
 ### Sprint 2
