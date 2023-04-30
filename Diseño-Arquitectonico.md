@@ -1,6 +1,6 @@
 Diseño Arquitectonico
 
-![DTOModel - background](https://user-images.githubusercontent.com/111405714/235330907-aff50720-48ec-4e32-bdce-8f124673d74f.jpg)
+![image](https://user-images.githubusercontent.com/111405714/235330930-f3fe54af-0c4b-492f-8c7a-7d89b88f5788.png)
 
 Diagrama de Contexto
 
