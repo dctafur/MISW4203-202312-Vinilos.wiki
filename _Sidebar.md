@@ -7,8 +7,8 @@
 * [Retrospectiva](Rectrospectiva)
 ----------
 ### Sprint 1
-* [Reunion Semana 3](Reunion-Semana-3)
 * [APK](APK-Sprint-1)
+* [Reunion Semana 3](Reuniones-Sprint-1)
 * [Diseño Arquitectonico](Diseño-Arquitectonico)
 * [Estrategia de pruebas](Estrategia-de-Pruebas)
 ----------
