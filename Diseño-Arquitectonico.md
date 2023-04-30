@@ -5,6 +5,7 @@ Diseño Arquitectonico
 Diagrama de Contexto
 
 ![image](https://user-images.githubusercontent.com/111405714/235330846-5a86e33a-e116-4579-81fd-e6495578a2fc.png)
+![image](https://user-images.githubusercontent.com/111102152/235369766-60624d7b-45db-492f-860d-1909be14ecdd.png)
 
 Modelo de Datos
 
