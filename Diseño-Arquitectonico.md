@@ -9,3 +9,5 @@ Diagrama de Contexto
 Modelo de Datos
 
 ![image](https://user-images.githubusercontent.com/111405714/235330889-ec049bd8-4569-4581-9fe3-e43754d025b9.png)
+
+Diagrama de paquetes
