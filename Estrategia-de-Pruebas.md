@@ -1,5 +1,8 @@
+En el siguiente enlace se puede encontrar el documento de la estrategia de pruebas
+
 [Estrategia Pruebas](https://github.com/dctafur/MISW4203-202312-Vinilos/files/11360428/Estrategia.Pruebas.docx)
 
+A continuacion, se encuentra las evidencias de los resultados de las pruebas realizadas:
 
 https://user-images.githubusercontent.com/111476195/235335844-bbe6abf2-7120-45d9-8c37-b06da77971f9.mov
 
