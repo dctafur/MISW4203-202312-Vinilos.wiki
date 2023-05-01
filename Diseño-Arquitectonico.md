@@ -1,4 +1,4 @@
-A continuacion se evidencia el diseño arquitectonico en base a las historias realizadas para el Sprint 1:
+A continuación se evidencia el diseño arquitectonico en base a las historias realizadas para el Sprint 1:
 
 Diseño Arquitectonico
 
