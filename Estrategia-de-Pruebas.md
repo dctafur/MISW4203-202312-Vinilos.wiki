@@ -18,7 +18,7 @@ https://user-images.githubusercontent.com/111476195/235335875-152db632-7952-4066
 
 https://user-images.githubusercontent.com/111476195/235335987-72d5b6ae-b781-4e2d-aba8-8b1335cf1fd7.mov
 
-Con dispositivos reales:
+Con dispositivos Fisicos:
 
 Xiamoi 11t - Android 13 TP1A.220624.014
 
@@ -27,5 +27,9 @@ Xiamoi 11t - Android 13 TP1A.220624.014
 ![IMG-20230430-WA0006](https://user-images.githubusercontent.com/111405714/235394346-387f6fc0-add1-405e-817a-04bcd44db30e.jpg)
 
 Vivo Y33s - Funtouch OS 12 Global
+
+![Screenshot_20230430_110309](https://user-images.githubusercontent.com/111405714/235394406-dd3246f2-9c8a-4d6a-b9db-f69bc147852f.jpg)
+
+![Screenshot_20230430_110312](https://user-images.githubusercontent.com/111405714/235394410-eb9d9330-a682-4065-83dc-177492b1494a.jpg)
 
 
