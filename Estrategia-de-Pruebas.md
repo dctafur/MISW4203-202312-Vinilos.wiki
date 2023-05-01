@@ -22,14 +22,12 @@ Con dispositivos Fisicos:
 
 Xiamoi 11t - Android 13 TP1A.220624.014
 
- <img src="https://user-images.githubusercontent.com/111405714/235394293-7e9e721a-2908-4c42-922d-0a2bcbeeafb7.jpg" width="350" height="800">
+<img src="https://user-images.githubusercontent.com/111405714/235394293-7e9e721a-2908-4c42-922d-0a2bcbeeafb7.jpg" width="350" height="800">
 
-![IMG-20230430-WA0006](https://user-images.githubusercontent.com/111405714/235394346-387f6fc0-add1-405e-817a-04bcd44db30e.jpg =350x800)
+<img src="https://user-images.githubusercontent.com/111405714/235394346-387f6fc0-add1-405e-817a-04bcd44db30e.jpg" width="350" height="800">
 
 Vivo Y33s - Funtouch OS 12 Global
 
-![Screenshot_20230430_110309](https://user-images.githubusercontent.com/111405714/235394406-dd3246f2-9c8a-4d6a-b9db-f69bc147852f.jpg =350x800)
+<img src="https://user-images.githubusercontent.com/111405714/235394406-dd3246f2-9c8a-4d6a-b9db-f69bc147852f.jpg" width="350" height="800">
 
-![Screenshot_20230430_110312](https://user-images.githubusercontent.com/111405714/235394410-eb9d9330-a682-4065-83dc-177492b1494a.jpg =350x800)
-
-
+<img src="https://user-images.githubusercontent.com/111405714/235394410-eb9d9330-a682-4065-83dc-177492b1494a.jpg" width="350" height="800">
