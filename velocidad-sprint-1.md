@@ -1,6 +1,7 @@
 ## Análisis de velocidad - Sprint 1
 
-<img width="739" alt="Captura de pantalla 2023-05-06 a la(s) 8 11 34 p m" src="https://user-images.githubusercontent.com/111476195/236652759-aa2bbf07-c3ad-4a17-8914-17c19282e580.png">
+<img width="743" alt="Captura de pantalla 2023-05-06 a la(s) 8 26 18 p m" src="https://user-images.githubusercontent.com/111476195/236653064-d017f800-b75f-4c10-8f68-3b69986c7585.png">
+
 
 Las Historias trabajadas en el Sprint 1 fueron:
  - HU001 (8 PH)
