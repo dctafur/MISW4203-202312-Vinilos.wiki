@@ -4,4 +4,6 @@ En el siguiente enlace se puede encontrar el documento de la estrategia de prueb
 
 A continuación, se encuentra las evidencias de los resultados de las pruebas realizadas:
 
-![HU003-Performer-List](https://user-images.githubusercontent.com/111405714/236724770-6b66e779-7af7-48f0-9f95-263c070dd102.png)
+### HUU06 - Consultar la información detallada de un coleccionista (Pixel 5 - API 33)
+
+[HU006-Pixel-5-API-33.webm](https://user-images.githubusercontent.com/111289423/236724778-f4f69343-2fc3-494b-a631-82d14f032c17.webm)
