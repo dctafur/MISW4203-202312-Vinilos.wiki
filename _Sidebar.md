@@ -15,6 +15,7 @@
 * [Retrospectiva](Rectrospectiva-Sprint-1)
 ----------
 ### Sprint 2
+* [Estrategia de pruebas](Estrategia-de-Pruebas-Sprint-2)
 * [Reuniones](Reuniones-Sprint-2)
 ----------
 ### Sprint 3
