@@ -4,3 +4,4 @@ En el siguiente enlace se puede encontrar el documento de la estrategia de prueb
 
 A continuación, se encuentra las evidencias de los resultados de las pruebas realizadas:
 
+![HU003-Performer-List](https://user-images.githubusercontent.com/111405714/236724770-6b66e779-7af7-48f0-9f95-263c070dd102.png)
