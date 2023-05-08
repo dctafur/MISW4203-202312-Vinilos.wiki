@@ -2,7 +2,7 @@ A continuación se evidencia el diseño arquitectonico en base a las historias r
 
 Diseño Arquitectonico
 
-![image](https://user-images.githubusercontent.com/111102152/236721207-91ccecc4-f3bc-4692-a403-a9a2435178a4.png)
+![file](https://user-images.githubusercontent.com/111102152/236721517-647bab81-16c7-457b-8fd7-8c1e948b8cde.png)
 
 Diagrama de Contexto
 
