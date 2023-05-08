@@ -1,6 +1,7 @@
 A continuación se evidencia el diseño arquitectonico en base a las historias realizadas para el Sprint 2:
 
 Diseño Arquitectonico
+
 El diagrama contiene mucho contenido, se recomienda abrirlo en una nueva pestaña para apreciar correctamente la arquitectura:
 
 ![file](https://user-images.githubusercontent.com/111102152/236721517-647bab81-16c7-457b-8fd7-8c1e948b8cde.png)
