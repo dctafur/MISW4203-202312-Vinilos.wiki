@@ -16,6 +16,7 @@
 ----------
 ### Sprint 2
 * [Estrategia de pruebas](Estrategia-de-Pruebas-Sprint-2)
+* [Diseño Arquitectonico](Diseño-Arquitectonico-Sprint-2)
 * [Reuniones](Reuniones-Sprint-2)
 ----------
 ### Sprint 3
