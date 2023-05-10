@@ -1,6 +1,6 @@
-## Técnicas para la reducción de consumo y para evitar “Application Not Responding Errors” (ANRs)
+### Técnicas para la reducción de consumo y para evitar “Application Not Responding Errors” (ANRs)
 
-### Corrutinas
+#### Corrutinas
 
 Las corrutinas son una herramienta de Android que brinda concurrencia y simplifica considerablemente la ejecución asíncrona del código. Estas ayudan a realizar operaciones de larga duración sin interrumpir la ejecución del hilo principal dedicado a la aplicación y sobre todo, a su interfaz gráfica de usuario. En el desarrollo del proyecto se implementaron corrutinas en los elementos de tipo _ViewModel_ para realizar operaciones como la consulta de información relacionada a la vista.
 
@@ -25,7 +25,7 @@ class AlbumsViewModel : ViewModel() {
 }
 ``` 
 
-### Caching
+#### Caching
 
 En el entorno móvil de Android existen limitaciones a causa de los recursos computacionales, entre los cuales cabe resaltar la memoria. Es importante que al momento de elegir la representación de los datos, se optimice la creación de objetos, y se busquen tipos de datos más adecuados en cuanto a tamaño ocupado en la memoria.
 
@@ -80,7 +80,7 @@ class AlbumsRepository {
 }
 ```
 
-### Caching de imágenes
+#### Caching de imágenes
 
 Cuando se trabaja con imágenes es necesario administrar cada imagen como un archivo dentro del sistema Android, de forma que estos puedan estar disponibles para la aplicación y ser procesados como elementos gráficos. Dado que se busca optimizar el espacio de almacenamiento, es importante tener en cuenta la compresión de los archivos y el espacio de disco que se va a alojar. Es por ello que en el desarrollo de este proyecto se utilizó la librería Coil para tal fin.
 
