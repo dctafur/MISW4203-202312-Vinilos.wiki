@@ -18,6 +18,6 @@
 * [Estrategia de pruebas](Estrategia-de-Pruebas-Sprint-2)
 * [Diseño Arquitectonico](Diseño-Arquitectonico-Sprint-2)
 * [Reuniones](Reuniones-Sprint-2)
-* [Reducción del consumo](Reducción-del-consumo)
+* [Técnicas para reducir consumo y evitar ANRs](Reducción-del-consumo)
 ----------
 ### Sprint 3
