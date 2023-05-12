@@ -17,6 +17,7 @@
 ### Sprint 2
 * [Estrategia de pruebas](Estrategia-de-Pruebas-Sprint-2)
 * [Diseño Arquitectonico](Diseño-Arquitectonico-Sprint-2)
+* [APK](APK-Sprint-2)
 * [Reuniones](Reuniones-Sprint-2)
 * [Técnicas para reducir consumo y evitar ANRs](Técnicas-para-reducir-consumo-y-evitar-ARNs)
 ----------
