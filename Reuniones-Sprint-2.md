@@ -1,1 +1,3 @@
 Semana 5 - [Reunion 1](https://uniandes-my.sharepoint.com/:v:/g/personal/ie_rodriguez_uniandes_edu_co/EbTW2x_elhBIrlihe7Ms-UMBqwVcDPWdo1GK1nyRGxRWDw?e=0IFIE6)
+
+Semana 5 - [Reunion 2]()
