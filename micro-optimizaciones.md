@@ -6,5 +6,6 @@ El siguiente es el reporte generado a partir del codigo realizado en la versión
 
 ![Captura de pantalla 2023-05-14 a la(s) 7 22 30 p m](https://github.com/dctafur/MISW4203-202312-Vinilos/assets/111476195/7e1d3db0-de63-438a-b697-5dbf183c9fd8)
 
-Y la siguiente imagen nos muestra el estado luego de las modificaciones realizadas en el PR micro-optimizaciones
+Y la siguiente imagen nos muestra el estado luego de las modificaciones realizadas en el PR [micro-optimizaciones](https://github.com/dctafur/MISW4203-202312-Vinilos/pull/48)
 
+![Captura de pantalla 2023-05-14 a la(s) 7 46 34 p m](https://github.com/dctafur/MISW4203-202312-Vinilos/assets/111476195/1f877564-7e30-4ab2-94e6-c403308ec36f)
