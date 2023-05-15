@@ -20,5 +20,6 @@
 * [APK](APK-Sprint-2)
 * [Reuniones](Reuniones-Sprint-2)
 * [Técnicas para reducir consumo y evitar ANRs](Técnicas-para-reducir-consumo-y-evitar-ARNs)
+* [Micro-optimizaciones](micro-optimizaciones)
 ----------
 ### Sprint 3
