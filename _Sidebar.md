@@ -21,5 +21,6 @@
 * [Reuniones](Reuniones-Sprint-2)
 * [Técnicas para reducir consumo y evitar ANRs](Técnicas-para-reducir-consumo-y-evitar-ARNs)
 * [Micro-optimizaciones](micro-optimizaciones)
+* [Perfilamiento de la app](Perfilamiento-de-la-app)
 ----------
 ### Sprint 3
