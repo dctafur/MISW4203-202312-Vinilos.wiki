@@ -24,3 +24,5 @@
 * [Perfilamiento de la app](Perfilamiento-de-la-app)
 ----------
 ### Sprint 3
+* [Estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3)
+* [Técnicas para reducir consumo y evitar ANRs](Técnicas-para-reducir-consumo-y-evitar-ARNs)
