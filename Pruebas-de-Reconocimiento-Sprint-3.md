@@ -1,24 +1,22 @@
-### Pruebas de reconocimiento
-
-#### Pruebas de exploración en Firebase
+### Pruebas de exploración en Firebase
 
 A continuación se muestran los hallazgos obtenidos al ejecutar las pruebas Robo con la herramienta de firebase TestLab:
 
-* Gráfico de rastreo
+#### Gráfico de rastreo
 
 ![image](https://github.com/dctafur/MISW4203-202312-Vinilos/assets/111289423/1118958c-e076-4b19-8412-c06084160ccb)
 
-* Video
+#### Video
 
 https://github.com/dctafur/MISW4203-202312-Vinilos/assets/111289423/1f1c5b5d-fac1-4317-a70b-2a23ae72b303
 
-* Rendimiento
+#### Rendimiento
 
 ![image](https://github.com/dctafur/MISW4203-202312-Vinilos/assets/111289423/996c286d-952c-40a8-888d-827b14011d65)
 
 ![image](https://github.com/dctafur/MISW4203-202312-Vinilos/assets/111289423/fe3f3c5d-31fc-43a6-868c-8505d8c4725c)
 
-* Accesibilidad
+#### Accesibilidad
 
 ![image](https://github.com/dctafur/MISW4203-202312-Vinilos/assets/111289423/c65a7bb5-b4b7-4e47-9122-02a831baf017)
 
@@ -28,8 +26,12 @@ https://github.com/dctafur/MISW4203-202312-Vinilos/assets/111289423/1f1c5b5d-fac
 
 ![image](https://github.com/dctafur/MISW4203-202312-Vinilos/assets/111289423/b123352d-87ad-4e30-8bba-f1288ee6ef0d)
 
-#### Pruebas de Monkey
+### Pruebas de Monkey
 
 A continuación se muestran los hallazgos obtenidos de ejecutar pruebas de Monkey que utilizan eventos aleatorios de todos los tipos:
 
+#### Video
+
 [device-2023-05-21-111335.webm](https://github.com/dctafur/MISW4203-202312-Vinilos/assets/111289423/d7ef6b8a-a174-4e9f-bbc7-03435a074ae1)
+
+
