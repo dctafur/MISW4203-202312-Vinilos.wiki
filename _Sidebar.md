@@ -26,4 +26,6 @@
 ----------
 ### Sprint 3
 * [Estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3)
+* [Pruebas E2E](Pruebas-E2E-Sprint-3)
+* [Pruebas de reconocimiento](Pruebas-de-Reconocimiento-Sprint-3)
 * [Técnicas para reducir consumo y evitar ANRs](Técnicas-para-reducir-consumo-y-evitar-ARNs)
