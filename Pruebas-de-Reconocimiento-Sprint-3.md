@@ -30,8 +30,11 @@ https://github.com/dctafur/MISW4203-202312-Vinilos/assets/111289423/1f1c5b5d-fac
 
 A continuación se muestran los hallazgos obtenidos de ejecutar pruebas de Monkey que utilizan eventos aleatorios de todos los tipos:
 
-#### Video
+#### Video 1
 
 [device-2023-05-21-111335.webm](https://github.com/dctafur/MISW4203-202312-Vinilos/assets/111289423/d7ef6b8a-a174-4e9f-bbc7-03435a074ae1)
 
+#### Video 2
+
+[device-2023-05-21-112046.webm](https://github.com/dctafur/MISW4203-202312-Vinilos/assets/111289423/22a76ab7-5893-49ba-adf4-b5a46618ba0a)
 
