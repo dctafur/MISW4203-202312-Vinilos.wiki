@@ -23,6 +23,7 @@
 * [Micro-optimizaciones](micro-optimizaciones)
 * [Perfilamiento de la app](Perfilamiento-de-la-app)
 * [Análisis de velocidad](velocidad-sprint-2)
+* [Retrospectiva](Rectrospectiva-Sprint-2)
 ----------
 ### Sprint 3
 * [Estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3)
