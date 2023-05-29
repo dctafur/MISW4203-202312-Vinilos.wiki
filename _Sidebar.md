@@ -28,6 +28,7 @@
 ### Sprint 3
 * [APK](APK-Sprint-3)
 * [Estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3)
+* [Accesibilidad](Accesibilidad-Sprint-3)
 * [Diseño Arquitectonico](Diseño-Arquitectonico-Sprint-3)
 * [Pruebas E2E](Pruebas-E2E-Sprint-3)
 * [Micro-optimizaciones](micro-optimizaciones-Sprint-3)
