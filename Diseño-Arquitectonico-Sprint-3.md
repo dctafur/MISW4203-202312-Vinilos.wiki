@@ -19,3 +19,6 @@ Diagrama de paquetes
 ![image](https://user-images.githubusercontent.com/111102152/235375900-e25f3ab8-b3b2-49ef-9cf4-19874bdbb7fa.png)
 
 Diagrama de componentes
+
+![image](https://github.com/dctafur/MISW4203-202312-Vinilos/assets/111102152/c5e03a28-daa6-4e3e-b382-23be08d7a03a)
+
