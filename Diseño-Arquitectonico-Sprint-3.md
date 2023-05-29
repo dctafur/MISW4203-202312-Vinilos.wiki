@@ -17,3 +17,5 @@ Modelo de Datos
 Diagrama de paquetes
 
 ![image](https://user-images.githubusercontent.com/111102152/235375900-e25f3ab8-b3b2-49ef-9cf4-19874bdbb7fa.png)
+
+Diagrama de componentes
