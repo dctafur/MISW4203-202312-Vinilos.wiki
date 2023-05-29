@@ -30,6 +30,7 @@
 * [Estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3)
 * [Diseño Arquitectonico](Diseño-Arquitectonico-Sprint-3)
 * [Pruebas E2E](Pruebas-E2E-Sprint-3)
+* [Micro-optimizaciones](micro-optimizaciones-Sprint-3)
 * [Pruebas de reconocimiento](Pruebas-de-Reconocimiento-Sprint-3)
 * [Perfilamiento de la app](Perfilamiento-de-la-app-Sprint-3)
 * [Técnicas para reducir consumo y evitar ANRs](Técnicas-para-reducir-consumo-y-evitar-ARNs)
